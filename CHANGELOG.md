@@ -9,6 +9,14 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Changed
 
+## [3.0.0] - 2026-12-07
+
+### Changed
+- Updated `Microsoft.Spatial` up to 7.10.0.
+- Updated `NewPlatform.Flexberry.ORM` up to 8.0.0.
+- Updated `NewPlatform.Flexberry.ORM.PostgresDataService` up to 8.0.0.
+- Changed constructor of `GisPostgresDataService` for Dependency Injection support (added `IBusinessServerProvider`).
+
 ## [2.1.1] - 2023-06-08
 
 ### Fixed
